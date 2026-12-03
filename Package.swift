@@ -19,8 +19,8 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "OpenTok",
-                url: "https://s3.us-east-1.amazonaws.com/artifact.tokbox.com/rel/otkit-ios-sdk-xcframework/vonage-ios-sdk-2.36.0.zip",
-                checksum: "1b14404cc6d9c66bd906dd3e8a564cb00a293012e24f4be3ffd19072f960be30"),
+                url: "https://s3.us-east-1.amazonaws.com/artifact.tokbox.com/rel/otkit-ios-sdk-xcframework/vonage-ios-sdk-2.35.2.zip",
+                checksum: "d1e56c899b43b2ce62a85ebcf6a35826c972c9449b943c93c46029ea8127b4d9"),
         .target(name: "VonageClientSDKVideo",
                 path: "Sources",
                 resources: [
